@@ -28,7 +28,7 @@
 👍 **Currently learning:** MBA for Startups at SGH. I’m exploring how people use AI to make sense of information without giving up their own judgement.
 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729DA&random=false&width=435&lines=Building+AI+products+from+idea+to+pilot" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729DA&random=false&width=435&lines=Building+AI+products" alt="Typing SVG" /></a>
 
 📚 **Featured project:**
 
@@ -72,6 +72,8 @@ I completed the four-month Dare IT mentoring programme, where I worked on manual
 
 
  # Courses
+* [Azure AI Engineer Associate- Kodilla] (https://odznakaplus.ibe.edu.pl/earned-credential/22540be7082e91816ec2e72477806525096213dff4029d4c059dd18a68dc5e16)
+* [Java Developer] (https://coderslab.pl/pl/java-developer)
 * [Harvard University CS50: Introduction to Computer Science](bit.ly/455d9g8)
 * [iOS & Swift - The Complete iOS App Development Bootcamp at The App Brewery](https://www.udemy.com/course/ios-13-app-development-bootcamp/)
 * [The Data Science Course: Complete Data Science Bootcamp](https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/)
