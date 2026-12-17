@@ -72,8 +72,8 @@ I completed the four-month Dare IT mentoring programme, where I worked on manual
 
 
  # Courses
-* [Azure AI Engineer Associate- Kodilla] (https://odznakaplus.ibe.edu.pl/earned-credential/22540be7082e91816ec2e72477806525096213dff4029d4c059dd18a68dc5e16)
-* [Java Developer] (https://coderslab.pl/pl/java-developer)
+* [Azure AI Engineer Associate- Kodilla](https://odznakaplus.ibe.edu.pl/earned-credential/22540be7082e91816ec2e72477806525096213dff4029d4c059dd18a68dc5e16)
+* [Java Developer](https://coderslab.pl/pl/java-developer)
 * [Harvard University CS50: Introduction to Computer Science](bit.ly/455d9g8)
 * [iOS & Swift - The Complete iOS App Development Bootcamp at The App Brewery](https://www.udemy.com/course/ios-13-app-development-bootcamp/)
 * [The Data Science Course: Complete Data Science Bootcamp](https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/)
