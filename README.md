@@ -1,43 +1,44 @@
 
-# ![octocat-1704374157054](https://github.com/magentaverse/magentaverse/assets/125647206/31082d30-49f2-4162-87b3-28f70a5f088d)  Hi, I'm happy to see you here!  ![](https://komarev.com/ghpvc/?username=magentaverse&color=ff69b4&base=2222) 
+# ![Octocat](https://github.com/magentaverse/magentaverse/assets/125647206/31082d30-49f2-4162-87b3-28f70a5f088d) Hi, I'm happy to see you here! ![](https://komarev.com/ghpvc/?username=magentaverse&color=ff69b4&base=2222)
 
 😇 **I’m Joanna (Asia), an AI product builder and founder of Clue.**
 
-💻 I take ideas from the first user conversation to a prototype, then work with engineers to get an MVP into users’ hands. I bring a software engineering background from Visa and a QA habit of checking what actually works. [More about my work on LinkedIn](https://www.linkedin.com/in/joanna-szaban)
+💻 I take ideas from the first user conversation to a prototype, then work with engineers to get an MVP into users’ hands. I bring a software engineering background from Visa, a product mindset, and a QA habit of checking what actually works.
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729DA&random=false&width=435&lines=Building+AI+products" alt="Building AI products" /></a>
 
-## 🚀Currently building [Clue.](https://getyourclue.com):
+---
 
- **Featured Product Case Study**
+## 🚀 Currently building Clue.
 
 ### Clue. | Information into clarity.
 
-A browser-native AI product designed to help people understand,
-contextualise, discover, and organise online information more intentionally.
+**Featured Product Case Study**
+
+A browser-native AI product designed to help people understand, contextualise, discover, and organise online information more intentionally.
 
 **My role:** Founder & AI Product Lead
 
-**From idea to MVP:** Product discovery, AI functionality design,
-requirements engineering, development coordination, pilot validation,
-and product iteration.
+**From idea to MVP:** Product discovery, AI functionality design, requirements engineering, development coordination, pilot validation, and product iteration.
 
-`AI Product Development` `LLM Integration` `Chromium Extension`
-`Product Strategy` `Responsible AI` `Human-Centred AI`
+`AI Product Development` `LLM Integration` `Chromium Extension` `Product Strategy` `Responsible AI` `Human-Centred AI`
 
-[Explore the full product case study →](LINK_DO_REPOZYTORIUM)
+[![Product Case Study](https://img.shields.io/badge/Explore-Product_Case_Study-A21CAF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/magentaverse/clue-product-case)
 
-[Visit Clue. website →](https://www.getyourclue.com)
-
-
+[![Clue. Website](https://img.shields.io/badge/Visit-Clue.-252525?style=for-the-badge&logoColor=white)](https://www.getyourclue.com)
 
 ![giphy](https://github.com/magentaverse/magentaverse/assets/125647206/6692f5c5-66ae-404f-9230-57019bcec137)
 
+---
 
+## 📫 How to reach me
 
-**📫 How to reach me:** <br>
-⚡ <a href="mailto:joanna.szaban@gmail.com">Send e-mail</a> <br>
+[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:joanna.szaban@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_connect-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joanna-szaban)
 
-**👉 What I bring to a team as a builder 👈**
+---
+
+## 👉 What I bring to a team as a builder
 
 ✨ I turn user needs into clear requirements and decide what’s worth building first.
 
@@ -47,65 +48,137 @@ and product iteration.
 
 ✨ My QA background helps me spot edge cases early and write checks the team can actually use.
 
-👍 **Currently learning:** MBA for Startups at SGH. I’m exploring how people use AI to make sense of information without giving up their own judgement.
+✨ I combine technical understanding, product thinking, and business objectives to turn ideas into meaningful solutions.
 
+✨ I believe AI should empower people to think critically, make informed decisions, and remain in control of their digital experiences.
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729DA&random=false&width=435&lines=Building+AI+products" alt="Typing SVG" /></a>
+## 🌱 Currently learning
 
-📚 **Featured project:**
+**MBA for Startups at SGH**
 
-* [Clue. product case study](https://github.com/magentaverse/clue-product-case) - the MVP, the beta and why I replaced a credibility score with something readers could act on.
+Exploring the intersection of artificial intelligence, product development, innovation, and business strategy.
 
+I'm particularly interested in how people use AI to make sense of information without giving up their own judgement.
 
-# 📚 My repositories
-**Earlier QA projects and test automation work**<br>
-👉 [Restful Booker API - Postman collection](https://github.com/magentaverse/Restful-booker-api-postman/tree/main)<br>
-👉 [Selenium Library & PyTest](https://github.com/magentaverse/Testy-Automatyczne-Zadnie-1)<br>
-✅ Check out the folder with my [Test Cases](https://drive.google.com/drive/u/0/folders/1N6onRvH2zfWY7E_H8zN1-74SeStdhP7q) <br>
-✅ Here you can find my repository using [Robot Framework](https://github.com/magentaverse/Dare_IT_Challenges_portfolio_robotframework)😊<br>
-✅ Below you can find links to reports<br>
-👉 [Bug report- QA](https://drive.google.com/drive/folders/11kk8od0-e42XKbh7TiwU4eMhVbe1Y8Lz?usp=drive_link)<br>
-👉 [Bug report- Manual](https://docs.google.com/spreadsheets/d/1E7mOC44nr_rsmfAjHgEcJGuP4UFl9JiBUO2BoCP3iM4/edit?usp=share_link)<br>
-👉 [Test Report- QA](https://drive.google.com/drive/folders/1BKBpN_qC-wAlJakpyTj_NR1YOyfUirtn?usp=drive_link)<br>
-👉 [Test Report- Manual](https://docs.google.com/spreadsheets/d/1ldist0q_1kzRJ5eNglwmTcWBmFiQi8AsFJUlnsVydOI/edit?usp=share_link)<br>
-👉 [Test Cases](https://drive.google.com/drive/u/0/folders/1snzV8IcBCjplSbxOPZC7yczg_8Y6oeDv)<br>
-👉 [OLX Mobile App Bug Report](https://docs.google.com/spreadsheets/d/1spw-wyhEo8o-eFHWI99EwZuyCuTNtOcYhbJn16EIyS4/edit#gid=0)<br>
+---
 
-# ⚙️ Technologies & Tools
+## ⚙️ Technologies & Tools
 
-**What I build with now:** Claude Code, Codex, Azure OpenAI, Python and Git/GitHub.
+**What I build with now:**
 
-![Static Badge](https://img.shields.io/badge/Tools-Postman-8A2BE2?logo=Postman&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-PyCharm-8A2BE2?logo=PyCharm&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-Jira-8A2BE2?logo=Jira&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-Confluence-8A2BE2?logo=Confluence&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-Slack-8A2BE2?logo=Slack&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-Git-8A2BE2?logo=Git&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-GitHub-8A2BE2?logo=GitHub&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-MySQL-8A2BE2?logo=MySQL&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-Firebase-8A2BE2?logo=Firebase&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-Xcode-8A2BE2?logo=Xcode&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Tools-XAMPP-8A2BE2?logo=XAMPP&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E)![Static Badge](https://img.shields.io/badge/Technology-Selenium-8A2BE2?logo=Selenium&logoColor=%23FFFFFF&link=%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EPostman%3C%2Ftitle%3E%3Cpath%20d%3D%22M13.527.099C6.955-.744.942%203.9.099%2010.473c-.843%206.572%203.8%2012.584%2010.373%2013.428%206.573.843%2012.587-3.801%2013.428-10.374C24.744%206.955%2020.101.943%2013.527.099zm2.471%207.485a.855.855%200%200%200-.593.25l-4.453%204.453-.307-.307-.643-.643c4.389-4.376%205.18-4.418%205.996-3.753zm-4.863%204.861l4.44-4.44a.62.62%200%201%201%20.847.903l-4.699%204.125-.588-.588zm.33.694l-1.1.238a.06.06%200%200%201-.067-.032.06.06%200%200%201%20.01-.073l.645-.645.512.512zm-2.803-.459l1.172-1.172.879.878-1.979.426a.074.074%200%200%201-.085-.039.072.072%200%200%201%20.013-.093zm-3.646%206.058a.076.076%200%200%201-.069-.083.077.077%200%200%201%20.022-.046h.002l.946-.946%201.222%201.222-2.123-.147zm2.425-1.256a.228.228%200%200%200-.117.256l.203.865a.125.125%200%200%201-.211.117h-.003l-.934-.934-.294-.295%203.762-3.758%201.82-.393.874.874c-1.255%201.102-2.971%202.201-5.1%203.268zm5.279-3.428h-.002l-.839-.839%204.699-4.125a.952.952%200%200%200%20.119-.127c-.148%201.345-2.029%203.245-3.977%205.091zm3.657-6.46l-.003-.002a1.822%201.822%200%200%201%202.459-2.684l-1.61%201.613a.119.119%200%200%200%200%20.169l1.247%201.247a1.817%201.817%200%200%201-2.093-.343zm2.578%200a1.714%201.714%200%200%201-.271.218h-.001l-1.207-1.207%201.533-1.533c.661.72.637%201.832-.054%202.522zM18.855%206.05a.143.143%200%200%200-.053.157.416.416%200%200%201-.053.45.14.14%200%200%200%20.023.197.141.141%200%200%200%20.084.03.14.14%200%200%200%20.106-.05.691.691%200%200%200%20.087-.751.138.138%200%200%200-.194-.033z%22%2F%3E%3C%2Fsvg%3E) ![Static Badge](https://img.shields.io/badge/Technology-Robot_Framework-8A2BE2?logo=robotframework&logoColor=%23FFFFFF) ![Static Badge](https://img.shields.io/badge/Technology-Cucumber-8A2BE2?logo=Cucumber&logoColor=%23FFFFFF) ![Static Badge](https://img.shields.io/badge/Technology-Typescript-8A2BE2?logo=Typescript&logoColor=%23FFFFFF)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/OpenAI_Codex-252525?style=flat&logo=openai&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-2563EB?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-  
-# Tech skills
+### AI & Product Development
 
-![AI Prototyping](https://img.shields.io/badge/AI%20Prototyping-A21CAF?style=flat) ![AI Output Evaluation](https://img.shields.io/badge/AI%20Output%20Evaluation-A21CAF?style=flat) ![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-2563EB?style=flat) ![Product Discovery](https://img.shields.io/badge/Product%20Discovery-0F766E?style=flat) ![MVP Delivery](https://img.shields.io/badge/MVP%20Delivery-0F766E?style=flat) ![Requirements & Acceptance Criteria](https://img.shields.io/badge/Requirements%20%26%20Acceptance%20Criteria-0F766E?style=flat)
+![AI Prototyping](https://img.shields.io/badge/AI_Prototyping-A21CAF)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-A21CAF)
+![AI Output Evaluation](https://img.shields.io/badge/AI_Output_Evaluation-A21CAF)
+![Responsible AI](https://img.shields.io/badge/Responsible_AI-A21CAF)
+![Product Discovery](https://img.shields.io/badge/Product_Discovery-0F766E)
+![MVP Delivery](https://img.shields.io/badge/MVP_Delivery-0F766E)
+![Requirements Engineering](https://img.shields.io/badge/Requirements_Engineering-0F766E)
+![Product Strategy](https://img.shields.io/badge/Product_Strategy-0F766E)
+![UX Evaluation](https://img.shields.io/badge/UX_Evaluation-0F766E)
 
-![Static Badge](https://img.shields.io/badge/Software_Testing-%238FCE00) ![Static Badge](https://img.shields.io/badge/Web_Testing-%238FCE00)
-![Static Badge](https://img.shields.io/badge/Mobile_Testing-%238FCE00) ![Static Badge](https://img.shields.io/badge/Test_Automation-%238FCE00) ![Static Badge](https://img.shields.io/badge/Usability_Testing-%238FCE00) ![Static Badge](https://img.shields.io/badge/Exploratory_Testing-%238FCE00) ![Static Badge](https://img.shields.io/badge/Creating_test_cases-%238FCE00) ![Static Badge](https://img.shields.io/badge/Reporting_bugs-%238FCE00) ![Static Badge](https://img.shields.io/badge/Finding_unique_CSS_Selectors_and_XPath-%238FCE00) ![Static Badge](https://img.shields.io/badge/Creating_diagrams_and_decision_tables-%238FCE00) ![Static Badge](https://img.shields.io/badge/Python-%238FCE00) ![Static Badge](https://img.shields.io/badge/Swift-%238FCE00) ![Static Badge](https://img.shields.io/badge/Swift_UI-%238FCE00) ![Static Badge](https://img.shields.io/badge/iOS_SDK-%238FCE00) ![Static Badge](https://img.shields.io/badge/REST%2FJSON-%238FCE00) ![Static Badge](https://img.shields.io/badge/UIKit-%238FCE00) ![Static Badge](https://img.shields.io/badge/Cocoa_Touch-%238FCE00) ![Static Badge](https://img.shields.io/badge/CocoaPods-%238FCE00) ![Static Badge](https://img.shields.io/badge/Third--party_libraries-%238FCE00) ![Static Badge](https://img.shields.io/badge/MVC-%238FCE00) ![Static Badge](https://img.shields.io/badge/SQL-%238FCE00) ![Static Badge](https://img.shields.io/badge/DevTools-%238FCE00) ![Static Badge](https://img.shields.io/badge/SCRUM-%238FCE00)
+### Software Engineering
 
- # [Dare IT Mentoring Program](https://www.dareit.io/mentoring) - 6th Edition
- ✅ **Completed the Software Testing path**</br></br>
+![Java](https://img.shields.io/badge/Java-8A2BE2)
+![Python](https://img.shields.io/badge/Python-8A2BE2)
+![TypeScript](https://img.shields.io/badge/TypeScript-8A2BE2)
+![Swift](https://img.shields.io/badge/Swift-8A2BE2)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-8A2BE2)
+![SQL](https://img.shields.io/badge/SQL-8A2BE2)
+![REST API](https://img.shields.io/badge/REST_API-8A2BE2)
+![Firebase](https://img.shields.io/badge/Firebase-8A2BE2)
+
+### Quality Engineering & Testing
+
+![Test Automation](https://img.shields.io/badge/Test_Automation-65A30D)
+![Selenium](https://img.shields.io/badge/Selenium-65A30D)
+![PyTest](https://img.shields.io/badge/PyTest-65A30D)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-65A30D)
+![Cucumber](https://img.shields.io/badge/Cucumber-65A30D)
+![Postman](https://img.shields.io/badge/Postman-65A30D)
+![Web Testing](https://img.shields.io/badge/Web_Testing-65A30D)
+![Mobile Testing](https://img.shields.io/badge/Mobile_Testing-65A30D)
+![Exploratory Testing](https://img.shields.io/badge/Exploratory_Testing-65A30D)
+![Usability Testing](https://img.shields.io/badge/Usability_Testing-65A30D)
+
+### Collaboration & Development Tools
+
+![Jira](https://img.shields.io/badge/Jira-2563EB)
+![Confluence](https://img.shields.io/badge/Confluence-2563EB)
+![Slack](https://img.shields.io/badge/Slack-2563EB)
+![Scrum](https://img.shields.io/badge/Scrum-2563EB)
+![PyCharm](https://img.shields.io/badge/PyCharm-2563EB)
+![Xcode](https://img.shields.io/badge/Xcode-2563EB)
+![DevTools](https://img.shields.io/badge/DevTools-2563EB)
+
+---
+
+## 📚 My repositories
+
+### Earlier QA projects and test automation work
+
+These projects represent my technical foundations in software quality, API testing, test automation, and structured evaluation - skills I now apply to building AI products.
+
+- [Restful Booker API - Postman collection](https://github.com/magentaverse/Restful-booker-api-postman/tree/main)
+- [Selenium Library & PyTest](https://github.com/magentaverse/Testy-Automatyczne-Zadnie-1)
+- [Robot Framework](https://github.com/magentaverse/Dare_IT_Challenges_portfolio_robotframework)
+
+<details>
+<summary>Explore additional QA documentation and reports</summary>
+
+- [Test Cases](https://drive.google.com/drive/u/0/folders/1N6onRvH2zfWY7E_H8zN1-74SeStdhP7q)
+- [QA Bug Reports](https://drive.google.com/drive/folders/11kk8od0-e42XKbh7TiwU4eMhVbe1Y8Lz?usp=drive_link)
+- [Manual Bug Report](https://docs.google.com/spreadsheets/d/1E7mOC44nr_rsmfAjHgEcJGuP4UFl9JiBUO2BoCP3iM4/edit?usp=share_link)
+- [QA Test Reports](https://drive.google.com/drive/folders/1BKBpN_qC-wAlJakpyTj_NR1YOyfUirtn?usp=drive_link)
+- [Manual Test Report](https://docs.google.com/spreadsheets/d/1ldist0q_1kzRJ5eNglwmTcWBmFiQi8AsFJUlnsVydOI/edit?usp=share_link)
+- [Additional Test Cases](https://drive.google.com/drive/u/0/folders/1snzV8IcBCjplSbxOPZC7yczg_8Y6oeDv)
+- [OLX Mobile App Bug Report](https://docs.google.com/spreadsheets/d/1spw-wyhEo8o-eFHWI99EwZuyCuTNtOcYhbJn16EIyS4/edit#gid=0)
+
+</details>
+
+---
+
+## 🎓 Education & Professional Development
+
+### [Dare IT Mentoring Program](https://www.dareit.io/mentoring) - 6th Edition
+
+✅ **Completed the Software Testing path**
+
 I completed the four-month Dare IT mentoring programme, where I worked on manual testing and QA with Daria Bajda.
 
+### Courses & Technical Training
 
+<details>
+<summary>Explore my courses and technical training</summary>
 
+- [Azure AI Engineer Associate - Kodilla](https://odznakaplus.ibe.edu.pl/earned-credential/22540be7082e91816ec2e72477806525096213dff4029d4c059dd18a68dc5e16)
+- [Java Developer](https://coderslab.pl/pl/java-developer)
+- [Harvard University CS50: Introduction to Computer Science](https://bit.ly/455d9g8)
+- [iOS & Swift - The Complete iOS App Development Bootcamp](https://www.udemy.com/course/ios-13-app-development-bootcamp/)
+- [The Data Science Course](https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/)
+- [The Complete SQL Bootcamp](https://www.udemy.com/course/the-complete-sql-bootcamp/)
+- [Agile Scrum Master Training](https://www.udemy.com/course/complete-professional-scrum-master-training-exam-simulator/)
+- [Dare IT Challenge QA + Python](https://www.dareit.io/challenges/wstep-do-testow-automatycznych)
+- [Dare IT Challenge Manual Tester](https://www.dareit.io/challenges/qa-manual-testing)
+- [Stanford University CS193p - Developing Applications for iOS using SwiftUI](https://cs193p.sites.stanford.edu/)
+- [ISTQB Foundation Level Training](https://www.udemy.com/course/istqb-foundation-level-2022-chapter-based-exam-questions/)
+- [Postman and API Testing](https://www.udemy.com/course/postman-crash-course-for-beginners-learn-rest-api-testing/)
+- [Appium Mobile Testing](https://www.udemy.com/course/mobile-automation-using-appiumselenium-3/)
+- [Cucumber BDD with Java](https://www.udemy.com/course/cucumber-tutorial/)
+- QA Marathon GoIT
 
+</details>
 
- # Courses
-* [Azure AI Engineer Associate- Kodilla](https://odznakaplus.ibe.edu.pl/earned-credential/22540be7082e91816ec2e72477806525096213dff4029d4c059dd18a68dc5e16)
-* [Java Developer](https://coderslab.pl/pl/java-developer)
-* [Harvard University CS50: Introduction to Computer Science](bit.ly/455d9g8)
-* [iOS & Swift - The Complete iOS App Development Bootcamp at The App Brewery](https://www.udemy.com/course/ios-13-app-development-bootcamp/)
-* [The Data Science Course: Complete Data Science Bootcamp](https://www.udemy.com/course/the-data-science-course-complete-data-science-bootcamp/)
-* [The Complete SQL Bootcamp: Go from Zero to Hero](https://www.udemy.com/course/the-complete-sql-bootcamp/)
-* [Complete Agile Scrum Master Certification Training](https://www.udemy.com/course/complete-professional-scrum-master-training-exam-simulator/)
-* [Dare IT Challenge QA + Python](https://www.dareit.io/challenges/wstep-do-testow-automatycznych)
-* [Dare IT Challenge Manual Tester](https://www.dareit.io/challenges/qa-manual-testing)
-* [Stanford University's course CS193p: Developing Applications for iOS using SwiftUI](https://cs193p.sites.stanford.edu/)
-* [ISTQB Foundation Level (CTFL)](https://www.udemy.com/course/istqb-foundation-level-2022-chapter-based-exam-questions/)
-* [Postman and API Testing](https://www.udemy.com/course/postman-crash-course-for-beginners-learn-rest-api-testing/)
-* [Appium Mobile Testing](https://www.udemy.com/course/mobile-automation-using-appiumselenium-3/)
-* [Cucumber BDD with Java -MasterClass Selenium Framework](https://www.udemy.com/course/cucumber-tutorial/)
-* QA Maraton GoIT (4 days)
+---
+
+**Curiosity. Technology. Human-centred innovation.**
+
+*Building AI products from idea to impact.*
