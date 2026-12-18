@@ -54,7 +54,7 @@ A browser-native AI product designed to help people understand, contextualise, d
 
 ## 🌱 Currently learning
 
-**MBA for Startups at SGH**
+**MBA for Startups at SGH Warsaw**
 
 Exploring the intersection of artificial intelligence, product development, innovation, and business strategy.
 
