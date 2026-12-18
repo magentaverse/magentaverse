@@ -6,7 +6,29 @@
 💻 I take ideas from the first user conversation to a prototype, then work with engineers to get an MVP into users’ hands. I bring a software engineering background from Visa and a QA habit of checking what actually works. [More about my work on LinkedIn](https://www.linkedin.com/in/joanna-szaban)
 
 
-🚀 **Currently building [Clue.](https://getyourclue.com):** a browser extension that summarises articles and helps readers decide what to verify. I defined the MVP, coordinated development and led a two-week beta.
+🚀 **Currently building [Clue.](https://getyourclue.com):** 
+
+## Featured Product Case Study
+
+### Clue. | Information into clarity.
+
+A browser-native AI product designed to help people understand,
+contextualise, discover, and organise online information more intentionally.
+
+**My role:** Founder & AI Product Lead
+
+**From idea to MVP:** Product discovery, AI functionality design,
+requirements engineering, development coordination, pilot validation,
+and product iteration.
+
+`AI Product Development` `LLM Integration` `Chromium Extension`
+`Product Strategy` `Responsible AI` `Human-Centred AI`
+
+[Explore the full product case study →](LINK_DO_REPOZYTORIUM)
+
+[Visit Clue. website →](https://www.getyourclue.com)
+
+
 
 ![giphy](https://github.com/magentaverse/magentaverse/assets/125647206/6692f5c5-66ae-404f-9230-57019bcec137)
 
