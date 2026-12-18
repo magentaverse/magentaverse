@@ -70,7 +70,7 @@ I'm particularly interested in how people use AI to make sense of information wi
 ![Codex](https://img.shields.io/badge/OpenAI_Codex-252525?style=flat&logo=openai&logoColor=white)
 ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-2563EB?style=flat)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
