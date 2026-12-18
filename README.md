@@ -6,9 +6,9 @@
 💻 I take ideas from the first user conversation to a prototype, then work with engineers to get an MVP into users’ hands. I bring a software engineering background from Visa and a QA habit of checking what actually works. [More about my work on LinkedIn](https://www.linkedin.com/in/joanna-szaban)
 
 
-🚀 **Currently building [Clue.](https://getyourclue.com):** 
+## 🚀Currently building [Clue.](https://getyourclue.com):
 
-## Featured Product Case Study
+ **Featured Product Case Study**
 
 ### Clue. | Information into clarity.
 
