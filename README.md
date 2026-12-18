@@ -3,7 +3,7 @@
 
 😇 **I’m Joanna (Asia), an AI product builder and founder of Clue.**
 
-💻 I take ideas from the first user conversation to a prototype, then work with engineers to get an MVP into users’ hands. I bring a software engineering background from Visa, a product mindset, and a QA habit of checking what actually works.
+💻 I take ideas from the first user conversation to a prototype, then work with engineers to get an MVP into users’ hands. I bring a software engineering background, a product mindset, and a QA habit of checking what actually works.
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F729DA&random=false&width=435&lines=Building+AI+products" alt="Building AI products" /></a>
 
