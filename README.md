@@ -125,6 +125,18 @@ I'm particularly interested in how people use AI to make sense of information wi
 
 ## 📚 My repositories
 
+### Azure AI Document Insight Assistant | Level Up (2025)
+
+**Team project — Perspektywy Women in Tech, Level Up AI Track**
+
+Together with my team, I developed an AI-powered document analysis assistant that generates summaries and extracts key information from PDF, DOCX and TXT files. The project combines document processing with Azure OpenAI and includes automated checks for AI output quality, such as summary length, repetition and the presence of key information.
+
+**Tech stack:** Python, Gradio, Azure OpenAI, Azure Document Intelligence, Docker, GitHub Actions, Azure Container Apps.
+
+**Focus:** AI engineering, collaborative software development, AI output evaluation and cloud deployment.
+
+[View the original team repository](https://github.com/LevelUP-AI-project/AZURE-AI-Document-Insight-Assistant)
+
 ### Earlier QA projects and test automation work
 
 These projects represent my technical foundations in software quality, API testing, test automation, and structured evaluation - skills I now apply to building AI products.
