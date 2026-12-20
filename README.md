@@ -126,6 +126,7 @@ I'm particularly interested in how people use AI to make sense of information wi
 ## 📚 My repositories
 
 ### Azure AI Document Insight Assistant | Level Up (2025)
+✅ **Completed AI path - Azure AI Engineer Associate**
 
 **Team project — Perspektywy Women in Tech, Level Up AI Track**
 
