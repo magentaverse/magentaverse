@@ -148,7 +148,7 @@ I built a backend application that helps parents organise their children’s toy
 
 **Focus:** Backend engineering, REST API design, authentication, database modelling and API testing.
 
-[View the original project repository](https://github.com/jszaban/ToysController)
+[View the project repository](https://github.com/magentaverse/ToysController) · [Original repository](https://github.com/jszaban/ToysController)
 
 ### Earlier QA projects and test automation work
 
