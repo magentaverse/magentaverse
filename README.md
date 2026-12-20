@@ -128,7 +128,7 @@ I'm particularly interested in how people use AI to make sense of information wi
 ### Azure AI Document Insight Assistant | Level Up (2025)
 ✅ **Completed AI path - Azure AI Engineer Associate**
 
-**Team project — Perspektywy Women in Tech, Level Up AI Track**
+**Team project - Perspektywy Women in Tech, Level Up AI Track**
 
 Together with my team, I developed an AI-powered document analysis assistant that generates summaries and extracts key information from PDF, DOCX and TXT files. The project combines document processing with Azure OpenAI and includes automated checks for AI output quality, such as summary length, repetition and the presence of key information.
 
@@ -140,7 +140,7 @@ Together with my team, I developed an AI-powered document analysis assistant tha
 
 ### ToysController | Visa Java Bootcamp (2025)
 
-**Final project — Visa & Coders Lab Java Bootcamp**
+**Final project - Visa & Coders Lab Java Bootcamp**
 
 I built a backend application that helps parents organise their children’s toys, track their availability and borrowing status, assign tags, and manage return dates. The project includes user authentication, relational data modelling, REST API endpoints and API documentation.
 
