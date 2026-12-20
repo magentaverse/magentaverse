@@ -138,6 +138,18 @@ Together with my team, I developed an AI-powered document analysis assistant tha
 
 [View the original team repository](https://github.com/LevelUP-AI-project/AZURE-AI-Document-Insight-Assistant)
 
+### ToysController | Visa Java Bootcamp (2025)
+
+**Final project — Visa & Coders Lab Java Bootcamp**
+
+I built a backend application that helps parents organise their children’s toys, track their availability and borrowing status, assign tags, and manage return dates. The project includes user authentication, relational data modelling, REST API endpoints and API documentation.
+
+**Tech stack:** Java 17, Spring Boot, Spring Security, Spring Data JPA, MySQL, Maven, Lombok, Swagger/OpenAPI.
+
+**Focus:** Backend engineering, REST API design, authentication, database modelling and API testing.
+
+[View the original project repository](https://github.com/jszaban/ToysController)
+
 ### Earlier QA projects and test automation work
 
 These projects represent my technical foundations in software quality, API testing, test automation, and structured evaluation - skills I now apply to building AI products.
