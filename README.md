@@ -54,9 +54,9 @@ A browser-native AI product designed to help people understand, contextualise, d
 
 ## 🌱 Currently learning
 
-**MBA for Startups at SGH Warsaw**
+**MBA for Startups — SGH Warsaw School of Economics (2025–present)**
 
-Exploring the intersection of artificial intelligence, product development, innovation, and business strategy.
+Scholarship recipient for the development of Clue. Connecting AI product development with customer discovery, business models, go-to-market strategy, product economics, and venture growth.
 
 I'm particularly interested in how people use AI to make sense of information without giving up their own judgement.
 
@@ -78,6 +78,10 @@ I'm particularly interested in how people use AI to make sense of information wi
 
 ![AI Prototyping](https://img.shields.io/badge/AI_Prototyping-A21CAF)
 ![LLM Integration](https://img.shields.io/badge/LLM_Integration-A21CAF)
+![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol_(MCP)-A21CAF)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-A21CAF)
+![AI Agents & Skills](https://img.shields.io/badge/AI_Agents_%26_Skills-A21CAF)
+![Human-in-the-loop Workflows](https://img.shields.io/badge/Human--in--the--loop_Workflows-A21CAF)
 ![AI Output Evaluation](https://img.shields.io/badge/AI_Output_Evaluation-A21CAF)
 ![Responsible AI](https://img.shields.io/badge/Responsible_AI-A21CAF)
 ![Product Discovery](https://img.shields.io/badge/Product_Discovery-0F766E)
@@ -124,6 +128,20 @@ I'm particularly interested in how people use AI to make sense of information wi
 ---
 
 ## 📚 My repositories
+
+### Behavioral Insights MCP | Agentic AI & Product Analytics (2026)
+
+**Independent, AI-assisted product prototype**
+
+An MCP tool server exploring how AI agents can help product teams turn behavioral data into evidence-based decisions. It compares customer segments, identifies funnel drop-offs, and drafts A/B experiments with success metrics and guardrails.
+
+**How it works:** MCP host → stdio client → FastMCP server → deterministic Python analytics on synthetic data. Three typed, read-only tools provide reproducible metrics and experiment drafts for human review; no campaign execution or customer data.
+
+**Tech stack:** Python, Model Context Protocol (MCP), FastMCP, tool calling, integration tests.
+
+**Focus:** Product analytics, hypothesis-driven experimentation, agentic workflows and human-in-the-loop decision-making.
+
+[Explore the project, architecture and example output](https://github.com/magentaverse/behavioral-insights-mcp)
 
 ### Azure AI Document Insight Assistant | Level Up (2025)
 ✅ **Completed AI path - Azure AI Engineer Associate**
