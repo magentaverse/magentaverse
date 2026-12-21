@@ -62,68 +62,32 @@ I'm particularly interested in how people use AI to make sense of information wi
 
 ---
 
-## ⚙️ Technologies & Tools
+## ⚙️ Technologies & Skills
 
-**What I build with now:**
+### AI & Product Management
 
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
-![Codex](https://img.shields.io/badge/OpenAI_Codex-252525?style=flat&logo=openai&logoColor=white)
-![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-2563EB?style=flat)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-### AI & Product Development
-
-![AI Prototyping](https://img.shields.io/badge/AI_Prototyping-A21CAF)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-A21CAF)
-![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol_(MCP)-A21CAF)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-A21CAF)
-![AI Agents & Skills](https://img.shields.io/badge/AI_Agents_%26_Skills-A21CAF)
-![Human-in-the-loop Workflows](https://img.shields.io/badge/Human--in--the--loop_Workflows-A21CAF)
-![AI Output Evaluation](https://img.shields.io/badge/AI_Output_Evaluation-A21CAF)
-![Responsible AI](https://img.shields.io/badge/Responsible_AI-A21CAF)
 ![Product Discovery](https://img.shields.io/badge/Product_Discovery-0F766E)
 ![MVP Delivery](https://img.shields.io/badge/MVP_Delivery-0F766E)
-![Requirements Engineering](https://img.shields.io/badge/Requirements_Engineering-0F766E)
-![Product Strategy](https://img.shields.io/badge/Product_Strategy-0F766E)
-![UX Evaluation](https://img.shields.io/badge/UX_Evaluation-0F766E)
+![Product Analytics](https://img.shields.io/badge/Product_Analytics-0F766E)
+![MCP](https://img.shields.io/badge/MCP-A21CAF)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-A21CAF)
+![AI Agents & Skills](https://img.shields.io/badge/AI_Agents_%26_Skills-A21CAF)
+![AI Evaluation](https://img.shields.io/badge/AI_Evaluation-A21CAF)
 
-### Software Engineering
+Product strategy, requirements engineering, AI prototyping, LLM integration, UX evaluation, responsible AI and human-in-the-loop workflows.
 
-![Java](https://img.shields.io/badge/Java-8A2BE2)
-![Python](https://img.shields.io/badge/Python-8A2BE2)
-![TypeScript](https://img.shields.io/badge/TypeScript-8A2BE2)
-![Swift](https://img.shields.io/badge/Swift-8A2BE2)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-8A2BE2)
-![SQL](https://img.shields.io/badge/SQL-8A2BE2)
-![REST API](https://img.shields.io/badge/REST_API-8A2BE2)
-![Firebase](https://img.shields.io/badge/Firebase-8A2BE2)
+### Engineering & Quality
 
-### Quality Engineering & Testing
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-2563EB?style=flat)
 ![Test Automation](https://img.shields.io/badge/Test_Automation-65A30D)
-![Selenium](https://img.shields.io/badge/Selenium-65A30D)
-![PyTest](https://img.shields.io/badge/PyTest-65A30D)
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-65A30D)
-![Cucumber](https://img.shields.io/badge/Cucumber-65A30D)
-![Postman](https://img.shields.io/badge/Postman-65A30D)
-![Web Testing](https://img.shields.io/badge/Web_Testing-65A30D)
-![Mobile Testing](https://img.shields.io/badge/Mobile_Testing-65A30D)
-![Exploratory Testing](https://img.shields.io/badge/Exploratory_Testing-65A30D)
-![Usability Testing](https://img.shields.io/badge/Usability_Testing-65A30D)
 
-### Collaboration & Development Tools
+**Engineering:** Spring Boot, REST APIs, SQL, TypeScript, Git/GitHub, Swift/SwiftUI, Firebase.
 
-![Jira](https://img.shields.io/badge/Jira-2563EB)
-![Confluence](https://img.shields.io/badge/Confluence-2563EB)
-![Slack](https://img.shields.io/badge/Slack-2563EB)
-![Scrum](https://img.shields.io/badge/Scrum-2563EB)
-![PyCharm](https://img.shields.io/badge/PyCharm-2563EB)
-![Visual Studio Code](https://img.shields.io/badge/PyCharm-2563EB)
-![Xcode](https://img.shields.io/badge/Xcode-2563EB)
-![DevTools](https://img.shields.io/badge/DevTools-2563EB)
+**QA:** Selenium, PyTest, Robot Framework, Cucumber, Postman, web/mobile, exploratory and usability testing.
+
+**AI & collaboration tools:** Claude Code, Codex, Jira, Confluence, Slack, Scrum, PyCharm, VS Code, Xcode, browser DevTools.
 
 ---
 
